@@ -1,0 +1,120 @@
+
+/* Thiết lập chung */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #eeeeee;
+    color: #333333;
+    font-size: 14px;
+}
+
+/* Khung trang */
+.khung-km {
+    width: 860px;
+    max-width: 100%;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+}
+
+/* Dải tiêu đề chính */
+header {
+    background-color: #C8102E;
+    color: #ffffff;
+    padding: 14px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+/* Dải tiêu đề phụ */
+.dai-phu {
+    background-color: #FBE3E8;
+    color: #C8102E;
+    font-weight: 700;
+    padding: 7px;
+    text-align: center;
+    font-size: 13px;
+}
+
+/* Bố cục 2 cột */
+.noi-dung {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    padding: 20px;
+}
+
+/* Định dạng hai cột */
+.cot-trai,
+.cot-phai {
+    padding: 10px 15px;
+    line-height: 1.6;
+}
+
+/* Đường kẻ phân cách giữa hai cột */
+.cot-trai {
+    border-right: 1px solid #cccccc;
+}
+
+.cot-phai {
+    padding-left: 20px;
+}
+
+/* Ảnh sản phẩm */
+.anh-san-pham {
+    width: 145px;
+    height: auto;
+    float: right;
+    margin: 0 0 15px 15px;
+}
+
+/* Tiêu đề nội dung */
+h3 {
+    color: #C8102E;
+    font-size: 13px;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+
+/* Danh sách */
+ul {
+    padding-left: 20px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+    text-align: justify;
+}
+
+/* Nội dung chữ đậm */
+strong {
+    font-weight: bold;
+}
+
+/* Hiển thị tốt trên điện thoại */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .noi-dung {
+        grid-template-columns: 1fr;
+    }
+
+    .cot-trai {
+        border-right: none;
+        border-bottom: 1px solid #cccccc;
+    }
+
+    .cot-phai {
+        padding-left: 15px;
+    }
+}
