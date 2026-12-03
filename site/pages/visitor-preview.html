@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Xem thử dòng lịch sử Việt Nam và thế giới trên Sử Việt khi chưa đăng nhập." />
+    <title>Xem thử dòng lịch sử — Sử Việt</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+    <header id="site-header"></header>
+
+    <main id="main" class="band">
+      <div class="wrap">
+        <div class="page-head">
+          <div>
+            <span class="kicker">Khách tham quan</span>
+            <h1 class="page-title">Xem thử dòng lịch sử</h1>
+            <p class="page-desc">
+              Duyệt nhanh những mốc son của lịch sử Việt Nam và thế giới trong chương trình THPT. Đăng nhập để lưu
+              trục thời gian, làm quiz và nộp bài.
+            </p>
+          </div>
+          <div class="row">
+            <a class="btn" href="register.html">Đăng ký học sinh</a>
+            <a class="btn-primary" href="login.html">Đăng nhập</a>
+          </div>
+        </div>
+
+        <div class="card card-flat">
+          <div class="toolbar mb-16">
+            <div class="filter-group" id="tag-filter" aria-label="Lọc theo mạch kiến thức">
+              <button type="button" class="filter-btn active" data-tag="">Tất cả</button>
+              <button type="button" class="filter-btn" data-tag="Việt Nam">Việt Nam</button>
+              <button type="button" class="filter-btn" data-tag="Thế giới">Thế giới</button>
+            </div>
+            <select class="select" id="period-filter" aria-label="Lọc theo giai đoạn">
+              <option value="">Mọi giai đoạn</option>
+            </select>
+            <input class="input" id="search" type="search" placeholder="Tìm theo tên sự kiện hoặc năm…" aria-label="Tìm sự kiện" />
+            <span class="muted tiny" id="result-count"></span>
+          </div>
+
+          <div id="event-grid" aria-live="polite">
+            <div class="loading"><span class="spinner" aria-hidden="true"></span>Đang tải sự kiện…</div>
+          </div>
+        </div>
+
+        <section class="mt-24">
+          <div class="page-head">
+            <div>
+              <span class="kicker">Khung chương trình</span>
+              <h2 class="section-title">Sáu giai đoạn tiêu biểu</h2>
+            </div>
+          </div>
+          <div class="chapter-grid" id="period-grid"></div>
+        </section>
+
+        <div class="row-between mt-24">
+          <p class="muted">Bạn đã sẵn sàng học cùng Sử Việt?</p>
+          <div class="row">
+            <a class="btn" href="index.html">Về trang chủ</a>
+            <a class="btn-primary" href="register.html">Tạo tài khoản học sinh</a>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer id="site-footer"></footer>
+    <div class="toast-stack" aria-live="polite"></div>
+
+    <script src="../js/seed.js"></script>
+    <script src="../js/api.js"></script>
+    <script type="module" src="../js/modules/preview.js"></script>
+  </body>
+</html>

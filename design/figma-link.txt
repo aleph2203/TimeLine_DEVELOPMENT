@@ -1,0 +1,16 @@
+Link thiết kế (Figma / Figma Make / Canva)
+==========================================
+
+Link xem thiết kế:
+  <DÁN-LINK-FIGMA-HOẶC-CANVA-TẠI-ĐÂY>
+
+Hướng dẫn điền:
+  1. Mở file thiết kế trên Figma / Figma Make / Canva.
+  2. Bấm "Share" -> "Copy link" (đặt quyền: Anyone with the link can view).
+  3. Dán link vào dòng trên (thay cho phần <...>).
+  4. Nếu có nhiều bản (mobile/desktop), thêm dòng "Link phụ:" và dán link thứ hai.
+
+Ghi chú:
+  - Bản giao diện gốc được tạo bằng Figma Make (React) và lưu trong thư mục src/ của repo.
+  - Bản HTML/CSS/JS thuần trong site/ giữ nguyên bố cục, màu sắc, typography của thiết kế Figma.
+  - Ảnh chụp màn hình (nếu có) đặt trong docs/reports/assets/ và trỏ tới ở báo cáo từng mốc.

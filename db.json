@@ -1,0 +1,1018 @@
+{
+  "meta": {
+    "name": "su-viet-db",
+    "version": 1,
+    "generatedAt": "2025-03-20T08:00:00.000Z",
+    "note": "Dữ liệu mẫu cho đồ án Sử Việt. Mọi mật khẩu demo đều là 123456."
+  },
+  "classes": [
+    {
+      "id": "c-12a1",
+      "name": "12A1",
+      "schoolYear": "2024-2025",
+      "teacherId": "u-teacher-01",
+      "room": "P.201",
+      "studentCount": 2,
+      "createdAt": "2024-08-15T02:00:00.000Z",
+      "updatedAt": "2025-03-10T02:00:00.000Z"
+    },
+    {
+      "id": "c-11b2",
+      "name": "11B2",
+      "schoolYear": "2024-2025",
+      "teacherId": "u-teacher-01",
+      "room": "P.203",
+      "studentCount": 1,
+      "createdAt": "2024-08-15T02:10:00.000Z",
+      "updatedAt": "2025-03-10T02:10:00.000Z"
+    },
+    {
+      "id": "c-10a3",
+      "name": "10A3",
+      "schoolYear": "2024-2025",
+      "teacherId": "u-teacher-02",
+      "room": "P.105",
+      "studentCount": 1,
+      "createdAt": "2024-08-15T02:20:00.000Z",
+      "updatedAt": "2025-03-10T02:20:00.000Z"
+    },
+    {
+      "id": "c-12a2",
+      "name": "12A2",
+      "schoolYear": "2024-2025",
+      "teacherId": "u-teacher-02",
+      "room": "P.202",
+      "studentCount": 1,
+      "createdAt": "2024-08-15T02:30:00.000Z",
+      "updatedAt": "2025-03-10T02:30:00.000Z"
+    },
+    {
+      "id": "c-11b1",
+      "name": "11B1",
+      "schoolYear": "2024-2025",
+      "teacherId": null,
+      "room": "P.204",
+      "studentCount": 0,
+      "createdAt": "2024-08-15T02:40:00.000Z",
+      "updatedAt": "2025-03-10T02:40:00.000Z"
+    }
+  ],
+  "users": [
+    {
+      "id": "u-admin-01",
+      "fullName": "Trần Hoài An",
+      "email": "admin@suviet.edu.vn",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "role": "admin",
+      "classId": null,
+      "status": "active",
+      "avatar": null,
+      "createdAt": "2024-07-01T01:00:00.000Z",
+      "updatedAt": "2025-03-01T01:00:00.000Z",
+      "lastLoginAt": "2025-03-18T14:20:00.000Z"
+    },
+    {
+      "id": "u-teacher-01",
+      "fullName": "Nguyễn Thu Hương",
+      "email": "huong.nguyen@suviet.edu.vn",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "role": "teacher",
+      "classId": null,
+      "status": "active",
+      "avatar": null,
+      "createdAt": "2024-07-05T01:30:00.000Z",
+      "updatedAt": "2025-03-02T03:15:00.000Z",
+      "lastLoginAt": "2025-03-19T08:05:00.000Z"
+    },
+    {
+      "id": "u-teacher-02",
+      "fullName": "Lê Thanh Tùng",
+      "email": "tung.le@suviet.edu.vn",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "role": "teacher",
+      "classId": null,
+      "status": "active",
+      "avatar": null,
+      "createdAt": "2024-07-05T01:40:00.000Z",
+      "updatedAt": "2025-03-02T03:20:00.000Z",
+      "lastLoginAt": "2025-03-17T09:45:00.000Z"
+    },
+    {
+      "id": "u-student-01",
+      "fullName": "Nguyễn Minh Anh",
+      "email": "minhanh@suviet.edu.vn",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "role": "student",
+      "classId": "c-12a1",
+      "status": "active",
+      "avatar": null,
+      "createdAt": "2024-08-20T01:00:00.000Z",
+      "updatedAt": "2025-03-18T08:30:00.000Z",
+      "lastLoginAt": "2025-03-20T02:10:00.000Z"
+    },
+    {
+      "id": "u-student-02",
+      "fullName": "Trần Đức Huy",
+      "email": "duchuy@suviet.edu.vn",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "role": "student",
+      "classId": "c-12a1",
+      "status": "active",
+      "avatar": null,
+      "createdAt": "2024-08-20T01:10:00.000Z",
+      "updatedAt": "2025-03-12T09:00:00.000Z",
+      "lastLoginAt": "2025-03-19T13:25:00.000Z"
+    },
+    {
+      "id": "u-student-03",
+      "fullName": "Phạm Gia Bảo",
+      "email": "giabao@suviet.edu.vn",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "role": "student",
+      "classId": "c-11b2",
+      "status": "inactive",
+      "avatar": null,
+      "createdAt": "2024-08-20T01:20:00.000Z",
+      "updatedAt": "2025-02-28T10:30:00.000Z",
+      "lastLoginAt": "2025-02-27T15:10:00.000Z"
+    },
+    {
+      "id": "u-student-04",
+      "fullName": "Đỗ Khánh Linh",
+      "email": "khanhlinh@suviet.edu.vn",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "role": "student",
+      "classId": "c-10a3",
+      "status": "active",
+      "avatar": null,
+      "createdAt": "2024-08-20T01:30:00.000Z",
+      "updatedAt": "2025-03-05T07:20:00.000Z",
+      "lastLoginAt": "2025-03-18T10:40:00.000Z"
+    },
+    {
+      "id": "u-student-05",
+      "fullName": "Vũ Hoàng Nam",
+      "email": "hoangnam@suviet.edu.vn",
+      "passwordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+      "role": "student",
+      "classId": "c-12a2",
+      "status": "active",
+      "avatar": null,
+      "createdAt": "2024-08-20T01:40:00.000Z",
+      "updatedAt": "2025-03-08T04:15:00.000Z",
+      "lastLoginAt": "2025-03-16T08:00:00.000Z"
+    }
+  ],
+  "periods": [
+    {
+      "id": "p-01",
+      "name": "Cận đại thế giới",
+      "startYear": 1789,
+      "endYear": 1917,
+      "theme": "Các cuộc cách mạng tư sản và chủ nghĩa xã hội hiện thực",
+      "description": "Giai đoạn chứng kiến Cách mạng Pháp 1789 và Cách mạng Tháng Mười Nga 1917 làm thay đổi cục diện thế giới.",
+      "order": 1,
+      "createdAt": "2024-09-01T01:00:00.000Z",
+      "updatedAt": "2025-01-10T01:00:00.000Z"
+    },
+    {
+      "id": "p-02",
+      "name": "Phong trào yêu nước Việt Nam",
+      "startYear": 1858,
+      "endYear": 1930,
+      "theme": "Kháng Pháp và tìm đường cứu nước",
+      "description": "Từ khi Pháp nổ súng xâm lược năm 1858 đến các phong trào Duy Tân, Đông Du và hoạt động của Nguyễn Ái Quốc.",
+      "order": 2,
+      "createdAt": "2024-09-01T01:10:00.000Z",
+      "updatedAt": "2025-01-10T01:10:00.000Z"
+    },
+    {
+      "id": "p-03",
+      "name": "Thắng lợi 1945 - 1954",
+      "startYear": 1945,
+      "endYear": 1954,
+      "theme": "Cách mạng Tháng Tám và kháng chiến chống Pháp",
+      "description": "Từ Tổng khởi nghĩa giành chính quyền đến chiến thắng Điện Biên Phủ và Hiệp định Genève.",
+      "order": 3,
+      "createdAt": "2024-09-01T01:20:00.000Z",
+      "updatedAt": "2025-01-10T01:20:00.000Z"
+    },
+    {
+      "id": "p-04",
+      "name": "Kháng chiến chống Mỹ",
+      "startYear": 1954,
+      "endYear": 1975,
+      "theme": "Giải phóng miền Nam, thống nhất đất nước",
+      "description": "Hai mươi mốt năm kháng chiến, kết thúc bằng Chiến dịch Hồ Chí Minh mùa xuân 1975.",
+      "order": 4,
+      "createdAt": "2024-09-01T01:30:00.000Z",
+      "updatedAt": "2025-01-10T01:30:00.000Z"
+    },
+    {
+      "id": "p-05",
+      "name": "Thế giới sau 1945",
+      "startYear": 1945,
+      "endYear": 1991,
+      "theme": "Chiến tranh Lạnh và trật tự hai cực",
+      "description": "Sự hình thành Liên Hợp Quốc và cuộc đối đầu Đông - Tây kéo dài đến khi Liên Xô tan rã năm 1991.",
+      "order": 5,
+      "createdAt": "2024-09-01T01:40:00.000Z",
+      "updatedAt": "2025-01-10T01:40:00.000Z"
+    },
+    {
+      "id": "p-06",
+      "name": "Đổi mới và hội nhập",
+      "startYear": 1975,
+      "endYear": 2025,
+      "theme": "Xây dựng và phát triển đất nước",
+      "description": "Từ sau 1975 đến công cuộc Đổi mới và hội nhập quốc tế sâu rộng của Việt Nam.",
+      "order": 6,
+      "createdAt": "2024-09-01T01:50:00.000Z",
+      "updatedAt": "2025-01-10T01:50:00.000Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "e-01",
+      "periodId": "p-01",
+      "title": "Cách mạng Pháp 1789",
+      "year": 1789,
+      "date": "1789-07-14",
+      "summary": "Quần chúng Paris phá ngục Bastille, mở đầu cuộc cách mạng tư sản Pháp.",
+      "description": "Ngày 14/7/1789, nhân dân Paris tấn công ngục Bastille - biểu tượng của chế độ phong kiến chuyên chế. Cuộc cách mạng lan rộng, lật đổ vương triều Bourbon, đưa giai cấp tư sản lên nắm quyền và tuyên bố quyền con người, quyền công dân.",
+      "location": "Paris, Pháp",
+      "image": null,
+      "tag": "Thế giới",
+      "tone": "tone-info",
+      "atlasPosition": null,
+      "createdAt": "2024-09-05T02:00:00.000Z",
+      "updatedAt": "2025-01-12T02:00:00.000Z"
+    },
+    {
+      "id": "e-02",
+      "periodId": "p-01",
+      "title": "Cách mạng Tháng Mười Nga",
+      "year": 1917,
+      "date": "1917-11-07",
+      "summary": "Nhà nước Xô viết đầu tiên ra đời, mở ra thời đại mới cho phong trào cách mạng thế giới.",
+      "description": "Ngày 7/11/1917 (25/10 theo lịch Nga), những người Bolshevik dưới sự lãnh đạo của V. I. Lênin lật đổ Chính phủ lâm thời, thành lập chính quyền Xô viết. Sự kiện này cổ vũ mạnh mẽ phong trào giải phóng dân tộc ở các nước thuộc địa, trong đó có Việt Nam.",
+      "location": "Petrograd, Nga",
+      "image": null,
+      "tag": "Thế giới",
+      "tone": "tone-danger",
+      "atlasPosition": null,
+      "createdAt": "2024-09-05T02:10:00.000Z",
+      "updatedAt": "2025-01-12T02:10:00.000Z"
+    },
+    {
+      "id": "e-03",
+      "periodId": "p-02",
+      "title": "Pháp nổ súng xâm lược Việt Nam",
+      "year": 1858,
+      "date": "1858-09-01",
+      "summary": "Liên quân Pháp - Tây Ban Nha tấn công Đà Nẵng, mở đầu quá trình xâm lược.",
+      "description": "Ngày 1/9/1858, liên quân Pháp - Tây Ban Nha nổ súng tấn công bán đảo Sơn Trà (Đà Nẵng). Triều đình Nguyễn cùng nhân dân tổ chức kháng chiến, mở đầu giai đoạn chống thực dân Pháp kéo dài gần một thế kỷ.",
+      "location": "Đà Nẵng, Việt Nam",
+      "image": null,
+      "tag": "Việt Nam",
+      "tone": "tone-danger",
+      "atlasPosition": { "x": 62, "y": 55 },
+      "createdAt": "2024-09-05T02:20:00.000Z",
+      "updatedAt": "2025-01-12T02:20:00.000Z"
+    },
+    {
+      "id": "e-04",
+      "periodId": "p-03",
+      "title": "Cách mạng Tháng Tám thành công",
+      "year": 1945,
+      "date": "1945-08-19",
+      "summary": "Tổng khởi nghĩa giành chính quyền trong cả nước, khai sinh nước Việt Nam Dân chủ Cộng hòa.",
+      "description": "Chớp thời cơ Nhật đầu hàng Đồng minh, Đảng và Việt Minh phát động Tổng khởi nghĩa. Ngày 19/8/1945, Hà Nội giành chính quyền; ngày 2/9/1945, Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập tại Quảng trường Ba Đình.",
+      "location": "Hà Nội, Việt Nam",
+      "image": null,
+      "tag": "Việt Nam",
+      "tone": "tone-gold",
+      "atlasPosition": { "x": 58, "y": 30 },
+      "createdAt": "2024-09-05T02:30:00.000Z",
+      "updatedAt": "2025-01-12T02:30:00.000Z"
+    },
+    {
+      "id": "e-05",
+      "periodId": "p-05",
+      "title": "Liên Hợp Quốc được thành lập",
+      "year": 1945,
+      "date": "1945-10-24",
+      "summary": "Hiến chương Liên Hợp Quốc có hiệu lực, mở ra cơ chế hợp tác quốc tế mới.",
+      "description": "Ngày 24/10/1945, Hiến chương Liên Hợp Quốc chính thức có hiệu lực sau khi được đa số quốc gia phê chuẩn. Tổ chức ra đời nhằm duy trì hòa bình, an ninh quốc tế và thúc đẩy hợp tác giữa các dân tộc.",
+      "location": "San Francisco, Hoa Kỳ",
+      "image": null,
+      "tag": "Thế giới",
+      "tone": "tone-info",
+      "atlasPosition": null,
+      "createdAt": "2024-09-05T02:40:00.000Z",
+      "updatedAt": "2025-01-12T02:40:00.000Z"
+    },
+    {
+      "id": "e-06",
+      "periodId": "p-03",
+      "title": "Chiến thắng Điện Biên Phủ",
+      "year": 1954,
+      "date": "1954-05-07",
+      "summary": "Chiến dịch Điện Biên Phủ toàn thắng, buộc Pháp ngồi vào bàn đàm phán Genève.",
+      "description": "Sau 56 ngày đêm chiến đấu (13/3 - 7/5/1954), quân và dân ta đập tan tập đoàn cứ điểm Điện Biên Phủ - pháo đài mạnh nhất của thực dân Pháp ở Đông Dương. Chiến thắng góp phần quyết định kết thúc chiến tranh, lập lại hòa bình ở Đông Dương.",
+      "location": "Điện Biên Phủ, Việt Nam",
+      "image": "/src/assets/dien-bien-phu.png",
+      "tag": "Việt Nam",
+      "tone": "tone-gold",
+      "atlasPosition": null,
+      "createdAt": "2024-09-05T02:50:00.000Z",
+      "updatedAt": "2025-01-12T02:50:00.000Z"
+    },
+    {
+      "id": "e-07",
+      "periodId": "p-04",
+      "title": "Đại thắng mùa Xuân 1975",
+      "year": 1975,
+      "date": "1975-04-30",
+      "summary": "Chiến dịch Hồ Chí Minh toàn thắng, non sông thu về một mối.",
+      "description": "Ngày 30/4/1975, xe tăng ta tiến vào Dinh Độc Lập, chính quyền Sài Gòn tuyên bố đầu hàng. Cuộc kháng chiến chống Mỹ cứu nước kết thúc thắng lợi, đất nước thống nhất, cả nước bước vào kỷ nguyên mới.",
+      "location": "Sài Gòn, Việt Nam",
+      "image": null,
+      "tag": "Việt Nam",
+      "tone": "tone-gold",
+      "atlasPosition": { "x": 55, "y": 78 },
+      "createdAt": "2024-09-05T03:00:00.000Z",
+      "updatedAt": "2025-01-12T03:00:00.000Z"
+    },
+    {
+      "id": "e-08",
+      "periodId": "p-05",
+      "title": "Liên Xô tan rã",
+      "year": 1991,
+      "date": "1991-12-26",
+      "summary": "Trật tự hai cực kết thúc, thế giới bước vào giai đoạn đa cực.",
+      "description": "Ngày 26/12/1991, Liên bang Cộng hòa Xã hội chủ nghĩa Xô viết chính thức giải thể. Chiến tranh Lạnh kết thúc, cục diện thế giới chuyển từ hai cực sang xu hướng đa cực và toàn cầu hóa.",
+      "location": "Moskva, Liên Xô",
+      "image": null,
+      "tag": "Thế giới",
+      "tone": "tone-dark",
+      "atlasPosition": null,
+      "createdAt": "2024-09-05T03:10:00.000Z",
+      "updatedAt": "2025-01-12T03:10:00.000Z"
+    }
+  ],
+  "timelines": [
+    {
+      "id": "t-01",
+      "ownerId": "u-student-01",
+      "title": "Việt Nam từ 1858 đến 1954",
+      "description": "Dòng thời gian cá nhân ghi lại các mốc kháng chiến chống Pháp.",
+      "eventIds": ["e-03", "e-04", "e-06"],
+      "status": "published",
+      "isPublic": true,
+      "viewCount": 24,
+      "createdAt": "2025-02-10T03:00:00.000Z",
+      "updatedAt": "2025-03-15T10:00:00.000Z"
+    },
+    {
+      "id": "t-02",
+      "ownerId": "u-student-01",
+      "title": "Thế giới biến động 1789 - 1917",
+      "description": "Hai cuộc cách mạng định hình thế kỷ XIX - XX.",
+      "eventIds": ["e-01", "e-02"],
+      "status": "published",
+      "isPublic": true,
+      "viewCount": 12,
+      "createdAt": "2025-02-12T03:00:00.000Z",
+      "updatedAt": "2025-03-16T09:30:00.000Z"
+    },
+    {
+      "id": "t-03",
+      "ownerId": "u-student-02",
+      "title": "Con đường thống nhất đất nước",
+      "description": "Từ Điện Biên Phủ 1954 đến mùa xuân 1975.",
+      "eventIds": ["e-06", "e-07"],
+      "status": "published",
+      "isPublic": true,
+      "viewCount": 18,
+      "createdAt": "2025-02-14T02:00:00.000Z",
+      "updatedAt": "2025-03-14T11:00:00.000Z"
+    },
+    {
+      "id": "t-04",
+      "ownerId": "u-student-04",
+      "title": "Trật tự thế giới sau 1945",
+      "description": "Liên Hợp Quốc và sự kết thúc Chiến tranh Lạnh.",
+      "eventIds": ["e-05", "e-08"],
+      "status": "draft",
+      "isPublic": false,
+      "viewCount": 0,
+      "createdAt": "2025-03-01T02:00:00.000Z",
+      "updatedAt": "2025-03-17T07:00:00.000Z"
+    },
+    {
+      "id": "t-05",
+      "ownerId": "u-student-05",
+      "title": "Những trang sử vàng",
+      "description": "Các mốc thắng lợi lớn của dân tộc.",
+      "eventIds": ["e-04", "e-06", "e-07"],
+      "status": "published",
+      "isPublic": true,
+      "viewCount": 7,
+      "createdAt": "2025-03-02T02:00:00.000Z",
+      "updatedAt": "2025-03-12T13:00:00.000Z"
+    },
+    {
+      "id": "t-06",
+      "ownerId": "u-student-03",
+      "title": "Tìm hiểu Cách mạng Tháng Mười",
+      "description": "Ảnh hưởng của Cách mạng Tháng Mười đến phong trào giải phóng dân tộc.",
+      "eventIds": ["e-02", "e-04"],
+      "status": "archived",
+      "isPublic": false,
+      "viewCount": 3,
+      "createdAt": "2025-01-20T02:00:00.000Z",
+      "updatedAt": "2025-02-25T06:00:00.000Z"
+    }
+  ],
+  "causalityLinks": [
+    {
+      "id": "cl-01",
+      "fromEventId": "e-01",
+      "toEventId": "e-02",
+      "relation": "lan-truyen",
+      "explanation": "Cách mạng Pháp 1789 cổ vũ tư tưởng dân chủ, tạo tiền đề cho các phong trào cách mạng châu Âu thế kỷ XIX, trong đó có Cách mạng Tháng Mười Nga.",
+      "strength": 3,
+      "createdAt": "2025-02-01T02:00:00.000Z",
+      "updatedAt": "2025-02-01T02:00:00.000Z"
+    },
+    {
+      "id": "cl-02",
+      "fromEventId": "e-02",
+      "toEventId": "e-04",
+      "relation": "anh-huong",
+      "explanation": "Cách mạng Tháng Mười Nga mở ra con đường cách mạng vô sản; Nguyễn Ái Quốc tìm thấy ở đó con đường cứu nước cho dân tộc Việt Nam.",
+      "strength": 5,
+      "createdAt": "2025-02-01T02:10:00.000Z",
+      "updatedAt": "2025-02-01T02:10:00.000Z"
+    },
+    {
+      "id": "cl-03",
+      "fromEventId": "e-03",
+      "toEventId": "e-06",
+      "relation": "nguyen-nhan",
+      "explanation": "Ách thống trị thực dân từ sau 1858 dẫn tới cuộc kháng chiến trường kỳ, mà đỉnh cao quân sự là chiến thắng Điện Biên Phủ 1954.",
+      "strength": 4,
+      "createdAt": "2025-02-01T02:20:00.000Z",
+      "updatedAt": "2025-02-01T02:20:00.000Z"
+    },
+    {
+      "id": "cl-04",
+      "fromEventId": "e-04",
+      "toEventId": "e-06",
+      "relation": "nguyen-nhan",
+      "explanation": "Nhà nước Việt Nam Dân chủ Cộng hòa ra đời tạo chính danh và tổ chức lực lượng cho kháng chiến chống Pháp.",
+      "strength": 4,
+      "createdAt": "2025-02-01T02:30:00.000Z",
+      "updatedAt": "2025-02-01T02:30:00.000Z"
+    },
+    {
+      "id": "cl-05",
+      "fromEventId": "e-06",
+      "toEventId": "e-07",
+      "relation": "ke-tiep",
+      "explanation": "Hiệp định Genève chia cắt đất nước, mở ra giai đoạn kháng chiến chống Mỹ kéo dài đến thắng lợi 1975.",
+      "strength": 3,
+      "createdAt": "2025-02-01T02:40:00.000Z",
+      "updatedAt": "2025-02-01T02:40:00.000Z"
+    },
+    {
+      "id": "cl-06",
+      "fromEventId": "e-05",
+      "toEventId": "e-08",
+      "relation": "boi-canh",
+      "explanation": "Liên Hợp Quốc ra đời trong bối cảnh trật tự hai cực; khi Chiến tranh Lạnh kết thúc năm 1991, vai trò của tổ chức này càng nổi bật.",
+      "strength": 2,
+      "createdAt": "2025-02-01T02:50:00.000Z",
+      "updatedAt": "2025-02-01T02:50:00.000Z"
+    },
+    {
+      "id": "cl-07",
+      "fromEventId": "e-07",
+      "toEventId": "e-05",
+      "relation": "anh-huong",
+      "explanation": "Thống nhất đất nước năm 1975 tạo điều kiện để Việt Nam tham gia đầy đủ các tổ chức quốc tế, trong đó có Liên Hợp Quốc (1977).",
+      "strength": 2,
+      "createdAt": "2025-02-01T03:00:00.000Z",
+      "updatedAt": "2025-02-01T03:00:00.000Z"
+    }
+  ],
+  "quizQuestions": [
+    {
+      "id": "q-01",
+      "eventId": "e-01",
+      "question": "Cách mạng Pháp bùng nổ vào năm nào?",
+      "options": ["1776", "1789", "1848", "1917"],
+      "correctIndex": 1,
+      "explanation": "Cách mạng tư sản Pháp bùng nổ ngày 14/7/1789 với sự kiện phá ngục Bastille.",
+      "difficulty": "easy",
+      "createdAt": "2025-02-05T02:00:00.000Z",
+      "updatedAt": "2025-02-05T02:00:00.000Z"
+    },
+    {
+      "id": "q-02",
+      "eventId": "e-02",
+      "question": "Ai lãnh đạo Cách mạng Tháng Mười Nga năm 1917?",
+      "options": ["C. Mác", "Ph. Ăng-ghen", "V. I. Lênin", "G. Stalin"],
+      "correctIndex": 2,
+      "explanation": "V. I. Lênin lãnh đạo những người Bolshevik giành chính quyền ở Petrograd tháng 10/1917.",
+      "difficulty": "easy",
+      "createdAt": "2025-02-05T02:10:00.000Z",
+      "updatedAt": "2025-02-05T02:10:00.000Z"
+    },
+    {
+      "id": "q-03",
+      "eventId": "e-03",
+      "question": "Thực dân Pháp nổ súng xâm lược Việt Nam đầu tiên ở đâu?",
+      "options": ["Gia Định", "Đà Nẵng", "Huế", "Hải Phòng"],
+      "correctIndex": 1,
+      "explanation": "Ngày 1/9/1858, liên quân Pháp - Tây Ban Nha tấn công bán đảo Sơn Trà, Đà Nẵng.",
+      "difficulty": "medium",
+      "createdAt": "2025-02-05T02:20:00.000Z",
+      "updatedAt": "2025-02-05T02:20:00.000Z"
+    },
+    {
+      "id": "q-04",
+      "eventId": "e-04",
+      "question": "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập vào ngày nào?",
+      "options": ["19/8/1945", "23/9/1945", "2/9/1945", "6/1/1946"],
+      "correctIndex": 2,
+      "explanation": "Ngày 2/9/1945, tại Quảng trường Ba Đình (Hà Nội), Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập.",
+      "difficulty": "easy",
+      "createdAt": "2025-02-05T02:30:00.000Z",
+      "updatedAt": "2025-02-05T02:30:00.000Z"
+    },
+    {
+      "id": "q-05",
+      "eventId": "e-06",
+      "question": "Chiến dịch Điện Biên Phủ kéo dài bao nhiêu ngày đêm?",
+      "options": ["30 ngày đêm", "45 ngày đêm", "56 ngày đêm", "60 ngày đêm"],
+      "correctIndex": 2,
+      "explanation": "Chiến dịch diễn ra 56 ngày đêm, từ 13/3 đến 7/5/1954.",
+      "difficulty": "medium",
+      "createdAt": "2025-02-05T02:40:00.000Z",
+      "updatedAt": "2025-02-05T02:40:00.000Z"
+    },
+    {
+      "id": "q-06",
+      "eventId": "e-06",
+      "question": "Chiến thắng Điện Biên Phủ buộc Pháp ký hiệp định nào?",
+      "options": ["Hiệp định Sơ bộ", "Hiệp định Genève", "Hiệp định Paris", "Hiệp định Giơ-ne-vơ 1973"],
+      "correctIndex": 1,
+      "explanation": "Chiến thắng Điện Biên Phủ góp phần quyết định buộc Pháp ký Hiệp định Genève (21/7/1954).",
+      "difficulty": "medium",
+      "createdAt": "2025-02-05T02:50:00.000Z",
+      "updatedAt": "2025-02-05T02:50:00.000Z"
+    },
+    {
+      "id": "q-07",
+      "eventId": "e-07",
+      "question": "Chiến dịch nào kết thúc kháng chiến chống Mỹ năm 1975?",
+      "options": ["Chiến dịch Tây Nguyên", "Chiến dịch Huế - Đà Nẵng", "Chiến dịch Hồ Chí Minh", "Chiến dịch Đường 9 - Nam Lào"],
+      "correctIndex": 2,
+      "explanation": "Chiến dịch Hồ Chí Minh (26/4 - 30/4/1975) kết thúc thắng lợi, giải phóng miền Nam.",
+      "difficulty": "easy",
+      "createdAt": "2025-02-05T03:00:00.000Z",
+      "updatedAt": "2025-02-05T03:00:00.000Z"
+    },
+    {
+      "id": "q-08",
+      "eventId": "e-05",
+      "question": "Liên Hợp Quốc chính thức thành lập vào ngày nào?",
+      "options": ["24/10/1945", "26/6/1945", "1/1/1942", "10/12/1948"],
+      "correctIndex": 0,
+      "explanation": "Hiến chương Liên Hợp Quốc có hiệu lực ngày 24/10/1945 - ngày được chọn làm Ngày Liên Hợp Quốc.",
+      "difficulty": "medium",
+      "createdAt": "2025-02-05T03:10:00.000Z",
+      "updatedAt": "2025-02-05T03:10:00.000Z"
+    },
+    {
+      "id": "q-09",
+      "eventId": "e-08",
+      "question": "Sự kiện nào đánh dấu chấm dứt trật tự hai cực?",
+      "options": ["Bức tường Berlin sụp đổ", "Liên Xô tan rã", "Khối SEV giải thể", "Hiệp ước Warsaw kết thúc"],
+      "correctIndex": 1,
+      "explanation": "Ngày 26/12/1991, Liên Xô tan rã, đánh dấu chấm dứt trật tự hai cực I-an-ta.",
+      "difficulty": "hard",
+      "createdAt": "2025-02-05T03:20:00.000Z",
+      "updatedAt": "2025-02-05T03:20:00.000Z"
+    },
+    {
+      "id": "q-10",
+      "eventId": "e-04",
+      "question": "Sự kiện nào tạo thời cơ cho Tổng khởi nghĩa Tháng Tám 1945?",
+      "options": ["Phát xít Đức đầu hàng", "Nhật Bản đầu hàng Đồng minh", "Pháp ký hiệp định Genève", "Mỹ ném bom Hiroshima"],
+      "correctIndex": 1,
+      "explanation": "Ngày 15/8/1945, Nhật Bản đầu hàng Đồng minh, tạo thời cơ 'ngàn năm có một' cho Tổng khởi nghĩa.",
+      "difficulty": "hard",
+      "createdAt": "2025-02-05T03:30:00.000Z",
+      "updatedAt": "2025-02-05T03:30:00.000Z"
+    }
+  ],
+  "quizResults": [
+    {
+      "id": "qr-01",
+      "userId": "u-student-01",
+      "answers": [1, 2, 1, 2, 2, 1, 2, 0, 1, 1],
+      "score": 10,
+      "total": 10,
+      "durationSec": 412,
+      "submittedAt": "2025-03-10T09:00:00.000Z"
+    },
+    {
+      "id": "qr-02",
+      "userId": "u-student-01",
+      "answers": [1, 2, 1, 2, 2, 1, 2, 0, 0, 1],
+      "score": 9,
+      "total": 10,
+      "durationSec": 455,
+      "submittedAt": "2025-03-16T08:30:00.000Z"
+    },
+    {
+      "id": "qr-03",
+      "userId": "u-student-02",
+      "answers": [1, 2, 1, 2, 2, 0, 2, 0, 1, 1],
+      "score": 9,
+      "total": 10,
+      "durationSec": 510,
+      "submittedAt": "2025-03-11T10:15:00.000Z"
+    },
+    {
+      "id": "qr-04",
+      "userId": "u-student-04",
+      "answers": [1, 2, 2, 2, 2, 1, 2, 0, 1, 0],
+      "score": 8,
+      "total": 10,
+      "durationSec": 620,
+      "submittedAt": "2025-03-12T03:40:00.000Z"
+    },
+    {
+      "id": "qr-05",
+      "userId": "u-student-05",
+      "answers": [1, 2, 1, 2, 1, 1, 2, 0, 1, 1],
+      "score": 9,
+      "total": 10,
+      "durationSec": 489,
+      "submittedAt": "2025-03-14T07:20:00.000Z"
+    },
+    {
+      "id": "qr-06",
+      "userId": "u-student-03",
+      "answers": [1, 2, 1, 1, 2, 1, 2, 1, 1, 0],
+      "score": 7,
+      "total": 10,
+      "durationSec": 700,
+      "submittedAt": "2025-02-26T14:05:00.000Z"
+    }
+  ],
+  "assignments": [
+    {
+      "id": "a-01",
+      "classId": "c-12a1",
+      "teacherId": "u-teacher-01",
+      "title": "Phân tích nguyên nhân thắng lợi Cách mạng Tháng Tám",
+      "description": "Trình bày 3 nguyên nhân chính (khách quan, chủ quan, nghệ thuật lãnh đạo) trong 500 từ, có dẫn chứng sự kiện.",
+      "dueAt": "2025-03-30T17:00:00.000Z",
+      "status": "open",
+      "maxScore": 10,
+      "createdAt": "2025-03-05T02:00:00.000Z",
+      "updatedAt": "2025-03-05T02:00:00.000Z"
+    },
+    {
+      "id": "a-02",
+      "classId": "c-12a1",
+      "teacherId": "u-teacher-01",
+      "title": "Vẽ trục thời gian kháng chiến chống Pháp",
+      "description": "Dựng dòng thời gian 1858 - 1954 với tối thiểu 5 mốc, kèm hình ảnh hoặc minh họa.",
+      "dueAt": "2025-03-25T17:00:00.000Z",
+      "status": "open",
+      "maxScore": 10,
+      "createdAt": "2025-03-03T02:30:00.000Z",
+      "updatedAt": "2025-03-03T02:30:00.000Z"
+    },
+    {
+      "id": "a-03",
+      "classId": "c-11b2",
+      "teacherId": "u-teacher-01",
+      "title": "Thuyết trình về Liên Hợp Quốc",
+      "description": "Chuẩn bị 5-7 slide về vai trò của Liên Hợp Quốc từ 1945 đến nay.",
+      "dueAt": "2025-04-05T17:00:00.000Z",
+      "status": "open",
+      "maxScore": 10,
+      "createdAt": "2025-03-06T02:00:00.000Z",
+      "updatedAt": "2025-03-06T02:00:00.000Z"
+    },
+    {
+      "id": "a-04",
+      "classId": "c-10a3",
+      "teacherId": "u-teacher-02",
+      "title": "Sơ đồ tư duy Chiến dịch Điện Biên Phủ",
+      "description": "Tóm tắt diễn biến 3 đợt tiến công bằng sơ đồ tư duy.",
+      "dueAt": "2025-03-22T17:00:00.000Z",
+      "status": "closed",
+      "maxScore": 10,
+      "createdAt": "2025-03-01T02:00:00.000Z",
+      "updatedAt": "2025-03-21T03:00:00.000Z"
+    },
+    {
+      "id": "a-05",
+      "classId": "c-12a2",
+      "teacherId": "u-teacher-02",
+      "title": "Tiểu luận: Bài học từ 1975",
+      "description": "Nêu 2 bài học lịch sử còn giá trị với công cuộc xây dựng đất nước hôm nay.",
+      "dueAt": "2025-04-10T17:00:00.000Z",
+      "status": "open",
+      "maxScore": 10,
+      "createdAt": "2025-03-08T02:00:00.000Z",
+      "updatedAt": "2025-03-08T02:00:00.000Z"
+    },
+    {
+      "id": "a-06",
+      "classId": "c-12a1",
+      "teacherId": "u-teacher-01",
+      "title": "Bài tập trắc nghiệm tổng hợp chương 1",
+      "description": "Làm bài trắc nghiệm 10 câu trên hệ thống, đạt tối thiểu 7/10.",
+      "dueAt": "2025-03-18T17:00:00.000Z",
+      "status": "closed",
+      "maxScore": 10,
+      "createdAt": "2025-02-28T02:00:00.000Z",
+      "updatedAt": "2025-03-19T02:00:00.000Z"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "s-01",
+      "assignmentId": "a-01",
+      "studentId": "u-student-01",
+      "content": "Cách mạng Tháng Tám thắng lợi nhờ sự lãnh đạo của Đảng và Chủ tịch Hồ Chí Minh, cùng thời cơ khách quan khi Nhật đầu hàng Đồng minh...",
+      "fileName": "bai-lam-minhanh.pdf",
+      "submittedAt": "2025-03-17T09:20:00.000Z",
+      "status": "graded",
+      "score": 9,
+      "feedback": "Lập luận tốt, cần bổ sung dẫn chứng về Mặt trận Việt Minh ở thôn quê.",
+      "gradedBy": "u-teacher-01",
+      "gradedAt": "2025-03-19T03:30:00.000Z"
+    },
+    {
+      "id": "s-02",
+      "assignmentId": "a-02",
+      "studentId": "u-student-02",
+      "content": "Dòng thời gian 5 mốc: 1858, 1884, 1930, 1945, 1954 kèm ghi chú nguyên nhân - kết quả.",
+      "fileName": "truc-thoi-gian-huy.pdf",
+      "submittedAt": "2025-03-15T14:00:00.000Z",
+      "status": "graded",
+      "score": 8.5,
+      "feedback": "Trình bày đẹp, bổ sung thêm mốc Hiệp định Genève.",
+      "gradedBy": "u-teacher-01",
+      "gradedAt": "2025-03-18T08:00:00.000Z"
+    },
+    {
+      "id": "s-03",
+      "assignmentId": "a-04",
+      "studentId": "u-student-04",
+      "content": "Sơ đồ tư duy 3 đợt: đợt 1 Bắc Him Lam - Độc Lập - Bản Kéo, đợt 2 cao điểm phía đông, đợt 3 tổng công kích.",
+      "fileName": "so-do-dien-bien-linh.pdf",
+      "submittedAt": "2025-03-20T06:30:00.000Z",
+      "status": "submitted",
+      "score": null,
+      "feedback": null,
+      "gradedBy": null,
+      "gradedAt": null
+    },
+    {
+      "id": "s-04",
+      "assignmentId": "a-01",
+      "studentId": "u-student-02",
+      "content": "Ba nguyên nhân: truyền thống yêu nước, sự chuẩn bị chu đáo 15 năm, thời cơ chín muồi.",
+      "fileName": "bai-lam-duchuy.docx",
+      "submittedAt": "2025-03-16T11:45:00.000Z",
+      "status": "returned",
+      "score": null,
+      "feedback": "Thiếu mục nghệ thuật lãnh đạo, nộp lại trước 30/3.",
+      "gradedBy": "u-teacher-01",
+      "gradedAt": "2025-03-18T09:10:00.000Z"
+    },
+    {
+      "id": "s-05",
+      "assignmentId": "a-03",
+      "studentId": "u-student-03",
+      "content": "Slide về 5 thành viên thường trực, các mục tiêu phát triển bền vững (SDGs).",
+      "fileName": "thuyet-trinh-lhq.pptx",
+      "submittedAt": "2025-03-28T08:00:00.000Z",
+      "status": "submitted",
+      "score": null,
+      "feedback": null,
+      "gradedBy": null,
+      "gradedAt": null
+    },
+    {
+      "id": "s-06",
+      "assignmentId": "a-05",
+      "studentId": "u-student-05",
+      "content": "Bài học 1: phát huy sức mạnh đại đoàn kết. Bài học 2: nắm bắt thời cơ, hành động quyết đoán.",
+      "fileName": "tieu-luan-hoangnam.pdf",
+      "submittedAt": "2025-04-02T07:00:00.000Z",
+      "status": "submitted",
+      "score": null,
+      "feedback": null,
+      "gradedBy": null,
+      "gradedAt": null
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n-01",
+      "userId": "u-student-01",
+      "title": "Bài làm đã được chấm",
+      "body": "Cô Hương đã chấm bài 'Phân tích nguyên nhân thắng lợi Cách mạng Tháng Tám': 9/10.",
+      "type": "grade",
+      "read": false,
+      "link": "assignments",
+      "createdAt": "2025-03-19T03:35:00.000Z"
+    },
+    {
+      "id": "n-02",
+      "userId": "u-student-01",
+      "title": "Nhắc hạn nộp bài",
+      "body": "Bài 'Vẽ trục thời gian kháng chiến chống Pháp' hạn chót 25/3/2025.",
+      "type": "deadline",
+      "read": false,
+      "link": "assignments",
+      "createdAt": "2025-03-18T01:00:00.000Z"
+    },
+    {
+      "id": "n-03",
+      "userId": "u-teacher-01",
+      "title": "Có bài nộp mới",
+      "body": "Trần Đức Huy vừa nộp lại bài 'Phân tích nguyên nhân thắng lợi Cách mạng Tháng Tám'.",
+      "type": "submission",
+      "read": false,
+      "link": "assignments",
+      "createdAt": "2025-03-18T09:15:00.000Z"
+    },
+    {
+      "id": "n-04",
+      "userId": "u-admin-01",
+      "title": "Tài khoản bị vô hiệu hóa",
+      "body": "Tài khoản Phạm Gia Bảo (11B2) đã chuyển sang trạng thái vô hiệu hóa.",
+      "type": "account",
+      "read": true,
+      "link": "users",
+      "createdAt": "2025-02-28T10:32:00.000Z"
+    },
+    {
+      "id": "n-05",
+      "userId": "u-student-02",
+      "title": "Bài làm được trả lại",
+      "body": "Bài 'Phân tích nguyên nhân thắng lợi Cách mạng Tháng Tám' cần nộp lại trước 30/3/2025.",
+      "type": "grade",
+      "read": true,
+      "link": "assignments",
+      "createdAt": "2025-03-18T09:12:00.000Z"
+    },
+    {
+      "id": "n-06",
+      "userId": "u-teacher-02",
+      "title": "Bài tập đã đóng",
+      "body": "Bài 'Sơ đồ tư duy Chiến dịch Điện Biên Phủ' (10A3) đã đóng nhận bài.",
+      "type": "system",
+      "read": true,
+      "link": "assignments",
+      "createdAt": "2025-03-21T03:05:00.000Z"
+    }
+  ],
+  "activityLogs": [
+    {
+      "id": "log-01",
+      "actorId": "u-student-01",
+      "action": "auth.login",
+      "targetType": "user",
+      "targetId": "u-student-01",
+      "detail": "Đăng nhập hệ thống",
+      "createdAt": "2025-03-20T02:10:00.000Z"
+    },
+    {
+      "id": "log-02",
+      "actorId": "u-teacher-01",
+      "action": "submission.grade",
+      "targetType": "submission",
+      "targetId": "s-01",
+      "detail": "Chấm bài của Nguyễn Minh Anh: 9/10",
+      "createdAt": "2025-03-19T03:30:00.000Z"
+    },
+    {
+      "id": "log-03",
+      "actorId": "u-student-01",
+      "action": "timeline.update",
+      "targetType": "timeline",
+      "targetId": "t-01",
+      "detail": "Cập nhật dòng thời gian 'Việt Nam từ 1858 đến 1954'",
+      "createdAt": "2025-03-15T10:00:00.000Z"
+    },
+    {
+      "id": "log-04",
+      "actorId": "u-admin-01",
+      "action": "user.update",
+      "targetType": "user",
+      "targetId": "u-student-03",
+      "detail": "Vô hiệu hóa tài khoản Phạm Gia Bảo",
+      "createdAt": "2025-02-28T10:30:00.000Z"
+    },
+    {
+      "id": "log-05",
+      "actorId": "u-teacher-01",
+      "action": "assignment.create",
+      "targetType": "assignment",
+      "targetId": "a-01",
+      "detail": "Giao bài 'Phân tích nguyên nhân thắng lợi Cách mạng Tháng Tám' cho 12A1",
+      "createdAt": "2025-03-05T02:00:00.000Z"
+    },
+    {
+      "id": "log-06",
+      "actorId": "u-student-02",
+      "action": "submission.create",
+      "targetType": "submission",
+      "targetId": "s-02",
+      "detail": "Nộp bài 'Vẽ trục thời gian kháng chiến chống Pháp'",
+      "createdAt": "2025-03-15T14:00:00.000Z"
+    },
+    {
+      "id": "log-07",
+      "actorId": "u-admin-01",
+      "action": "settings.update",
+      "targetType": "settings",
+      "targetId": "setting-quiz-pass",
+      "detail": "Đổi điểm đạt bài kiểm tra thành 7/10",
+      "createdAt": "2025-03-01T01:20:00.000Z"
+    },
+    {
+      "id": "log-08",
+      "actorId": "u-teacher-02",
+      "action": "assignment.close",
+      "targetType": "assignment",
+      "targetId": "a-04",
+      "detail": "Đóng bài 'Sơ đồ tư duy Chiến dịch Điện Biên Phủ'",
+      "createdAt": "2025-03-21T03:00:00.000Z"
+    }
+  ],
+  "settings": [
+    {
+      "id": "setting-site-name",
+      "key": "siteName",
+      "label": "Tên hệ thống",
+      "value": "Sử Việt",
+      "updatedBy": "u-admin-01",
+      "updatedAt": "2025-03-01T01:00:00.000Z"
+    },
+    {
+      "id": "setting-school-year",
+      "key": "schoolYear",
+      "label": "Năm học",
+      "value": "2024-2025",
+      "updatedBy": "u-admin-01",
+      "updatedAt": "2025-03-01T01:00:00.000Z"
+    },
+    {
+      "id": "setting-quiz-pass",
+      "key": "quizPassScore",
+      "label": "Điểm đạt bài kiểm tra",
+      "value": 7,
+      "updatedBy": "u-admin-01",
+      "updatedAt": "2025-03-01T01:20:00.000Z"
+    },
+    {
+      "id": "setting-quiz-attempts",
+      "key": "quizMaxAttempts",
+      "label": "Số lần làm bài tối đa",
+      "value": 3,
+      "updatedBy": "u-admin-01",
+      "updatedAt": "2025-03-01T01:00:00.000Z"
+    },
+    {
+      "id": "setting-default-theme",
+      "key": "defaultTheme",
+      "label": "Giao diện mặc định",
+      "value": "light",
+      "updatedBy": "u-admin-01",
+      "updatedAt": "2025-03-01T01:00:00.000Z"
+    },
+    {
+      "id": "setting-maintenance",
+      "key": "maintenanceMode",
+      "label": "Chế độ bảo trì",
+      "value": false,
+      "updatedBy": "u-admin-01",
+      "updatedAt": "2025-03-01T01:00:00.000Z"
+    }
+  ]
+}

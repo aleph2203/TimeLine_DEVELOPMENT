@@ -1,0 +1,263 @@
+/* =========================================================
+   Sử Việt — Responsive (desktop → tablet → mobile)
+   Nạp sau style.css trên mọi trang.
+   ========================================================= */
+
+@media (max-width: 1100px) {
+  .site-nav {
+    display: none;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .split,
+  .split-350,
+  .split-300 {
+    grid-template-columns: 1fr;
+  }
+
+  .side-sticky {
+    position: static;
+  }
+
+  .chapter-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .auth-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-hero {
+    display: none;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero .wrap {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-art {
+    order: -1;
+  }
+
+  .hero-frame img {
+    height: 320px;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-card {
+    grid-template-columns: 1fr;
+  }
+
+  .graph {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .chapter-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .setting-row {
+    grid-template-columns: 1fr;
+  }
+
+  .table-wrap {
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+@media (max-width: 720px) {
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .header-inner {
+    height: 68px;
+  }
+
+  .brand-sub {
+    display: none;
+  }
+
+  .header-user-text {
+    display: none;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .graph {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-stats {
+    gap: 22px;
+  }
+
+  .hero-stats strong {
+    font-size: 24px;
+  }
+
+  .band {
+    padding: 52px 0;
+  }
+
+  .page-head {
+    margin-bottom: 22px;
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .demo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .story-section {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .event-hero {
+    padding: 46px 0;
+  }
+
+  .app-main {
+    padding: 26px 0 40px;
+  }
+
+  .card {
+    padding: 18px;
+  }
+
+  .card-head {
+    padding: 16px 18px;
+  }
+
+  .app-nav a {
+    min-height: 46px;
+    padding: 0 12px;
+    font-size: 11px;
+  }
+
+  .setting-row {
+    gap: 8px;
+  }
+
+  .quiz-nav {
+    flex-direction: column-reverse;
+  }
+
+  .quiz-nav .btn,
+  .quiz-nav .btn-primary {
+    width: 100%;
+  }
+
+  .timeline-track button {
+    min-width: 120px;
+  }
+}
+
+@media (max-width: 480px) {
+  .wrap,
+  .wrap-wide {
+    width: calc(100% - 32px);
+  }
+
+  .hero-actions .btn,
+  .hero-actions .btn-primary {
+    width: 100%;
+  }
+
+  .header-actions .btn-icon {
+    width: 36px;
+    height: 36px;
+  }
+
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .feature-body {
+    padding: 24px;
+  }
+
+  .timeline-strip .tick {
+    min-width: 92px;
+  }
+
+  .hero-caption {
+    padding: 20px;
+  }
+
+  .hero-caption h2 {
+    font-size: 24px;
+  }
+
+  table.data {
+    min-width: 680px;
+  }
+
+  .modal-card {
+    padding: 18px;
+  }
+
+  .toast-stack {
+    right: 12px;
+    bottom: 12px;
+    width: calc(100vw - 24px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* In ấn cơ bản cho trang sự kiện / bài học */
+@media print {
+  .site-header,
+  .site-footer,
+  .toast-stack,
+  .modal,
+  .btn,
+  .btn-primary,
+  .btn-icon,
+  .app-nav {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .card,
+  .story-section {
+    break-inside: avoid;
+  }
+}

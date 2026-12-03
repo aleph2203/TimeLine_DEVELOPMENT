@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đăng nhập — Sử Việt</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body data-auth="login">
+    <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+    <header id="site-header"></header>
+
+    <main id="main" class="auth-layout">
+      <aside class="auth-hero" aria-hidden="true">
+        <img src="../assets/images/dien-bien-phu.png" alt="" />
+        <blockquote>“Dân ta phải biết sử ta, cho tường gốc tích nước nhà Việt Nam.”</blockquote>
+        <cite>Hồ Chí Minh · Lịch sử nước ta, 1942</cite>
+      </aside>
+
+      <section class="auth-panel">
+        <div class="auth-box">
+          <span class="kicker">Chào mừng trở lại</span>
+          <h1>Đăng nhập</h1>
+          <p>Tiếp tục hành trình học Lịch sử cùng Sử Việt.</p>
+
+          <form class="auth-card" id="auth-form" novalidate>
+            <div class="form-error" id="form-error" role="alert" hidden></div>
+            <label class="field">
+              <span class="label">Email</span>
+              <input class="input" type="email" name="email" autocomplete="email" placeholder="ten.ban@suviet.edu.vn" required />
+            </label>
+            <label class="field">
+              <span class="label">Mật khẩu</span>
+              <input class="input" type="password" name="password" autocomplete="current-password" placeholder="Nhập mật khẩu" required />
+            </label>
+            <div class="row-between mb-16">
+              <label class="tiny muted"><input type="checkbox" name="remember" checked /> Ghi nhớ đăng nhập</label>
+              <a class="tiny text-primary" href="forgot-password.html">Quên mật khẩu?</a>
+            </div>
+            <button class="btn-primary btn-block btn-lg" type="submit">Đăng nhập</button>
+          </form>
+
+          <div class="auth-note">
+            <strong class="tiny">Tài khoản demo — mật khẩu 123456</strong>
+            <div class="demo-grid">
+              <button type="button" class="btn btn-sm" data-demo="minhanh@suviet.edu.vn">Học sinh</button>
+              <button type="button" class="btn btn-sm" data-demo="huong.nguyen@suviet.edu.vn">Giáo viên</button>
+              <button type="button" class="btn btn-sm" data-demo="admin@suviet.edu.vn">Quản trị</button>
+            </div>
+          </div>
+
+          <p class="auth-switch">Chưa có tài khoản? <a href="register.html">Đăng ký học sinh</a></p>
+          <p class="auth-switch"><a href="index.html">← Về trang chủ</a></p>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast-stack" aria-live="polite"></div>
+    <script src="../js/seed.js"></script>
+    <script src="../js/api.js"></script>
+    <script type="module" src="../js/modules/auth.js"></script>
+  </body>
+</html>

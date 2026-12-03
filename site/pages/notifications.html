@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thông báo — Sử Việt</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/responsive.css" />
+  </head>
+  <body data-account="notifications">
+    <a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+    <header id="site-header"></header>
+
+    <main id="main" class="wrap band">
+      <div class="page-head">
+        <div>
+          <span class="kicker">Hộp thư</span>
+          <h1 class="page-title">Thông báo</h1>
+          <p class="page-desc">Cập nhật bài tập, điểm số và hoạt động tài khoản.</p>
+        </div>
+        <div class="row">
+          <button type="button" class="btn" id="mark-all" disabled>Đánh dấu đã đọc tất cả</button>
+          <a class="btn" href="profile.html">Hồ sơ</a>
+        </div>
+      </div>
+
+      <div id="notif-count" class="muted tiny mb-16"></div>
+      <div id="notif-list">
+        <div class="loading"><span class="spinner" aria-hidden="true"></span>Đang tải thông báo…</div>
+      </div>
+    </main>
+
+    <footer id="site-footer"></footer>
+    <div class="toast-stack" aria-live="polite"></div>
+
+    <script src="../js/seed.js"></script>
+    <script src="../js/api.js"></script>
+    <script type="module" src="../js/modules/account.js"></script>
+  </body>
+</html>

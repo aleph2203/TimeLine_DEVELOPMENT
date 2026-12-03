@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Be Vietnam Pro', sans-serif;
+  --font-serif: 'Playfair Display', serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { background: #fbfaf6; color: #2b3543; font-family: 'Be Vietnam Pro', sans-serif; }
+  button, a { cursor: pointer; }
+  button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid rgba(143, 31, 36, .24); outline-offset: 2px; }
+}
+
+@layer components {
+  .section-kicker { display: block; margin-bottom: .55rem; color: #8f1f24; font-size: .7rem; font-weight: 700; letter-spacing: .17em; text-transform: uppercase; }
+  .section-title { font-family: 'Playfair Display', serif; font-size: clamp(2.1rem, 4vw, 3.5rem); line-height: 1.1; font-weight: 600; color: #18283d; }
+  .story-section { display: grid; grid-template-columns: 52px 1fr; gap: 1.4rem; border-top: 1px solid #ded7cd; padding-top: 2rem; }
+  .story-section > span { font-family: 'Playfair Display', serif; font-size: 1.5rem; font-weight: 700; color: #8f1f24; }
+  .story-section h2 { margin-bottom: 1.2rem; font-family: 'Playfair Display', serif; font-size: clamp(2rem, 4vw, 2.75rem); line-height: 1.1; font-weight: 600; color: #18283d; }
+  .story-section p { margin-top: 1rem; color: #676a6d; font-size: .97rem; line-height: 1.9; }
+  .story-section blockquote { margin-top: 1.8rem; border-left: 3px solid #8f1f24; background: #f2efe8; padding: 1.4rem 1.6rem; font-family: 'Playfair Display', serif; font-size: 1.45rem; font-style: italic; color: #18283d; }
+  .story-section cite { display: block; margin-top: .7rem; font-family: 'Be Vietnam Pro', sans-serif; font-size: .72rem; font-style: normal; color: #77736d; }
+  .form-label { display: block; margin-bottom: .5rem; color: #344154; font-size: .78rem; font-weight: 700; }
+  .form-input { margin-bottom: 1.15rem; width: 100%; border: 1px solid #ded8cf; border-radius: .75rem; background: #fbfaf6; padding: .82rem 1rem; color: #18283d; font-size: .85rem; transition: border-color .2s, box-shadow .2s; }
+  .form-input::placeholder { color: #a19d96; }
+  .form-input:focus { border-color: #8f1f24; box-shadow: 0 0 0 3px rgba(143,31,36,.08); outline: none; }
+}
+
+@media (max-width: 600px) {
+  .story-section { grid-template-columns: 1fr; gap: .5rem; }
+}
+
+/* Theme overrides stay outside Tailwind layers so they reliably win over utilities. */
+.app-shell,
+.app-shell * {
+  transition-property: background-color, border-color, color, box-shadow;
+  transition-duration: 200ms;
+}
+
+.app-shell[data-theme='dark'] { background: #0d151f; color: #d5dce5; }
+.app-shell[data-theme='dark'] header { border-color: #293646; background: rgba(13, 21, 31, .94); }
+.app-shell[data-theme='dark'] [class~="bg-[#fbfaf6]"] { background-color: #0d151f; }
+.app-shell[data-theme='dark'] [class~="bg-[#f2efe8]"] { background-color: #131e2a; }
+.app-shell[data-theme='dark'] [class~="bg-white"] { background-color: #172331; }
+.app-shell[data-theme='dark'] [class~="text-[#18283d]"],
+.app-shell[data-theme='dark'] [class~="text-[#344154]"],
+.app-shell[data-theme='dark'] [class~="text-[#384454]"] { color: #edf2f7; }
+.app-shell[data-theme='dark'] [class~="text-[#555b63]"],
+.app-shell[data-theme='dark'] [class~="text-[#5e6470]"],
+.app-shell[data-theme='dark'] [class~="text-[#686d75]"],
+.app-shell[data-theme='dark'] [class~="text-[#676a6d]"],
+.app-shell[data-theme='dark'] [class~="text-[#6d6a65]"],
+.app-shell[data-theme='dark'] [class~="text-[#70747a]"],
+.app-shell[data-theme='dark'] [class~="text-[#73716c]"],
+.app-shell[data-theme='dark'] [class~="text-[#74716b]"],
+.app-shell[data-theme='dark'] [class~="text-[#77736d]"],
+.app-shell[data-theme='dark'] [class~="text-[#7c7b79]"],
+.app-shell[data-theme='dark'] [class~="text-[#8a867e]"],
+.app-shell[data-theme='dark'] [class~="text-[#8b8275]"],
+.app-shell[data-theme='dark'] [class~="text-[#8c877e]"] { color: #aeb9c6; }
+.app-shell[data-theme='dark'] [class*="border-[#d7"],
+.app-shell[data-theme='dark'] [class*="border-[#dd"],
+.app-shell[data-theme='dark'] [class*="border-[#de"],
+.app-shell[data-theme='dark'] [class*="border-[#e7"],
+.app-shell[data-theme='dark'] [class*="border-[#e8"],
+.app-shell[data-theme='dark'] .story-section { border-color: #344253; }
+.app-shell[data-theme='dark'] .form-input { border-color: #344253; background: #101a26; color: #edf2f7; }
+.app-shell[data-theme='dark'] .section-title,
+.app-shell[data-theme='dark'] .story-section h2 { color: #edf2f7; }
+.app-shell[data-theme='dark'] .story-section p { color: #b4bfca; }
+.app-shell[data-theme='dark'] .story-section blockquote { background: #172331; color: #edf2f7; }
